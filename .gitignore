@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.venv/
+.env
+.coverage
+.pytest_cache/
+.ruff_cache/
+
+# runtime artifacts
+runs/
+*.trace.json
+
+.DS_Store
+.vscode/
